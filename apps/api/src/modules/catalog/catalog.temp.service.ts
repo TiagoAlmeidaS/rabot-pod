@@ -1,0 +1,1 @@
+async createProduct(data: CreateProductInput): Promise<Product> {\n  const newProduct: Product = {\n    id: Date.now().toString(),\n    isActive: true,\n    variants: [],\n    printAreas: [],\n    createdAt: new Date(),\n    updatedAt: new Date(),\n    ...data\n  };\n  this.products.push(newProduct);\n  return newProduct;\n}
